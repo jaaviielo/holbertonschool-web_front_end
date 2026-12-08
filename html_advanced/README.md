@@ -8,4 +8,6 @@
 
 article.html: adding aside tags inside main.
 
+5-index.html: adding section tags inside main.
+
 
