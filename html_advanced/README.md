@@ -19,3 +19,7 @@ article.html: adding aside tags inside main.
 9-index.html: adding level 2 headings to different section tags.
 
 10-index.html: adding level 3 headings to different section tags.
+
+11-styleguide.html: changing the title removing the text from header main footer creating new section inside main.
+
+
