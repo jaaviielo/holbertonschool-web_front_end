@@ -32,4 +32,4 @@ article.html: adding aside tags inside main.
 
 16-index.html: structuring the sections.
 
-
+17-index.html: adding line break and comments.
