@@ -36,4 +36,10 @@ article.html: adding aside tags inside main.
 
 18-index.html: linking the logo.
 
+about.html: About page for Techium, introducing the company, its culture, and how it works.
+
+latest_news.html: Latest News page for Techium, displaying recent articles and updates.
+
+contact.html: Contact page for Techium, providing information for getting in touch.
+
 
