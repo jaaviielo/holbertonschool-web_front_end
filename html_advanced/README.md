@@ -4,4 +4,6 @@
 
 2-index.html: adde to the head meta charset, viewport, title, description, favicons,
 
-3
+3-index.html: Simple header, main, footer.
+
+4
