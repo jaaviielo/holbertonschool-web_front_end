@@ -24,4 +24,6 @@ article.html: adding aside tags inside main.
 
 12-index.html: adding paragraphs to homepage.
 
+13-styleguide.html: Add paragraphs to styleguide.
+
 
