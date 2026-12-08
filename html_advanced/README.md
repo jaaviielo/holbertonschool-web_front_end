@@ -42,4 +42,6 @@ latest_news.html: Latest News page for Techium, displaying recent articles and u
 
 contact.html: Contact page for Techium, providing information for getting in touch.
 
+20-index.html: adding links that point to /.
+
 
