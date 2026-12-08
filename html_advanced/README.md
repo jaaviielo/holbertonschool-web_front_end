@@ -27,3 +27,5 @@ article.html: adding aside tags inside main.
 13-styleguide.html: Add paragraphs to styleguide.
 
 14-index.html: add span tags in the firts header with text Techium before nav tags.
+
+15-index.html: wrapping the contents of header, section and footer inside div tags.
