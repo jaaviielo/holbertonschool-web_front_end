@@ -54,4 +54,6 @@ contact.html: Contact page for Techium, providing information for getting in tou
 
 25-index.html: secondary navigation menu in the footer after the div.
 
+26-styleguide.html: lists for the styleguide inside main.
+
 
