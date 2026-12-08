@@ -6,4 +6,6 @@
 
 3-index.html: Simple header, main, footer.
 
-4
+article.html: adding aside tags inside main.
+
+
