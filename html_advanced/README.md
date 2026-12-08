@@ -44,4 +44,6 @@ contact.html: Contact page for Techium, providing information for getting in tou
 
 20-index.html: adding links that point to /.
 
+21-index.html: adding social media links inside div tags at the footer.
+
 
