@@ -10,4 +10,6 @@ article.html: adding aside tags inside main.
 
 5-index.html: adding section tags inside main.
 
+6-index.html: adding Work, News, Testimonial articles.
+
 
