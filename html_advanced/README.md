@@ -94,4 +94,6 @@ contact.html: Contact page for Techium, providing information for getting in tou
 
 23-index.html: adding links to services, works, latest news sections.
 
+24-index.html: unordered listing the links in nav & footer.
+
 
