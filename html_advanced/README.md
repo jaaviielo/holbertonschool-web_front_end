@@ -14,4 +14,20 @@ article.html: adding aside tags inside main.
 
 7-index.html: adding navigation tags inside header.
 
+8-index.html: adding level 1 heading inside main before sections with the text Homepage.
+
+8-index.html: adding level 1 heading inside main before sections with the text Homepage.
+
+8-index.html: adding level 1 heading inside main before sections with the text Homepage.
+
+8-index.html: adding level 1 heading inside main before sections with the text Homepage.
+
+8-index.html: adding level 1 heading inside main before sections with the text Homepage.
+
+8-index.html: adding level 1 heading inside main before sections with the text Homepage.
+
+8-index.html: adding level 1 heading inside main before sections with the text Homepage.
+
+8-index.html: adding level 1 heading inside main before sections with the text Homepage.
+
 
