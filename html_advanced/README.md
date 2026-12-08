@@ -22,4 +22,6 @@ article.html: adding aside tags inside main.
 
 11-styleguide.html: changing the title removing the text from header main footer creating new section inside main.
 
+12-index.html: adding paragraphs to homepage.
+
 
