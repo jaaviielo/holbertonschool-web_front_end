@@ -12,4 +12,6 @@ article.html: adding aside tags inside main.
 
 6-index.html: adding Work, News, Testimonial articles.
 
+7-index.html: adding navigation tags inside header.
+
 
