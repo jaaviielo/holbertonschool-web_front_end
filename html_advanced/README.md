@@ -70,3 +70,7 @@ contact.html: Contact page for Techium, providing information for getting in tou
 
 33-styleguide.html: Add a Star Wars trilogy table with caption, col/row scoped headers,
 director and release date columns.
+
+34-styleguide.html: I added the Details comment and the new section after Table, inside main.
+
+
