@@ -64,64 +64,8 @@ contact.html: Contact page for Techium, providing information for getting in tou
 
 30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
 
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
-30-styleguide.html: "Blockquotes" section added after the Horizontal rule section.
-
 31-index.html: adding address and latest news author in the footer.
+
+32-styleguide.html: adding the Typography comment and the new section after Blockquotes, inside main.
 
 
