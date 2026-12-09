@@ -57,3 +57,7 @@ contact.html: Contact page for Techium, providing information for getting in tou
 26-styleguide.html: lists for the styleguide inside main.
 
 27-index.html: after horizontal rule at the footer between the two div added a paragraph.
+
+28-styleguide.html: horizontal rule in main after Lists section.
+
+
