@@ -79,4 +79,6 @@ director and release date columns.
 
 index.html: updated the footer: inside each social media link, replaced the text with the corresponding SVG, setting `width="25px"` and `height="25px"`. The `<a>` tags and their `href` attributes remain unchanged.
 
+38-styleguide.html: added the Video comment and the new section after Details, inside the main element.
+
 
