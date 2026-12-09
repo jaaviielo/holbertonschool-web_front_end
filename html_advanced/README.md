@@ -73,4 +73,6 @@ director and release date columns.
 
 34-styleguide.html: I added the Details comment and the new section after Table, inside main.
 
+35-index.html: I replaced the header span with the image and added the same image to the footer, before the address.
+
 
