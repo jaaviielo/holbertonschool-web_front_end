@@ -81,4 +81,6 @@ index.html: updated the footer: inside each social media link, replaced the text
 
 38-styleguide.html: added the Video comment and the new section after Details, inside the main element.
 
+39-styleguide.html: added the Audio comment and the new section after Video, inside the main element.
+
 
