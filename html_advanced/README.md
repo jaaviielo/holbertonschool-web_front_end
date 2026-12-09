@@ -77,4 +77,6 @@ director and release date columns.
 
 36-index.html: added the images to Works, About Us, Latest News, and Testimonials, with the attributes required by the instructions.
 
+index.html: updated the footer: inside each social media link, replaced the text with the corresponding SVG, setting `width="25px"` and `height="25px"`. The `<a>` tags and their `href` attributes remain unchanged.
+
 
