@@ -1,5 +1,9 @@
 /* Task 5: Variables for the font size */
 
+html {
+  font-size: 62.5%;
+}
+
 :root {
   --font-size-small: 1.2rem;
   --font-size-medium: 1.6rem;
