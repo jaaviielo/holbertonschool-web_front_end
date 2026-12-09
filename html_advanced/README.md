@@ -60,4 +60,6 @@ contact.html: Contact page for Techium, providing information for getting in tou
 
 28-styleguide.html: horizontal rule in main after Lists section.
 
+29-index.html: adding client quotes to Testimonials section.
+
 
