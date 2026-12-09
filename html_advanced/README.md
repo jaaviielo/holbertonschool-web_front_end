@@ -68,4 +68,5 @@ contact.html: Contact page for Techium, providing information for getting in tou
 
 32-styleguide.html: adding the Typography comment and the new section after Blockquotes, inside main.
 
-
+33-styleguide.html: Add a Star Wars trilogy table with caption, col/row scoped headers,
+director and release date columns.
