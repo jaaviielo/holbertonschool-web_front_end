@@ -71,8 +71,10 @@ contact.html: Contact page for Techium, providing information for getting in tou
 33-styleguide.html: Add a Star Wars trilogy table with caption, col/row scoped headers,
 director and release date columns.
 
-34-styleguide.html: I added the Details comment and the new section after Table, inside main.
+34-styleguide.html: added the Details comment and the new section after Table, inside main.
 
-35-index.html: I replaced the header span with the image and added the same image to the footer, before the address.
+35-index.html: replaced the header span with the image and added the same image to the footer, before the address.
+
+36-index.html: added the images to Works, About Us, Latest News, and Testimonials, with the attributes required by the instructions.
 
 
